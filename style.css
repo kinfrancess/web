@@ -1,0 +1,792 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: lato, sans-serif;
+}
+
+.pos {
+    display: none;
+    background-color: white;
+    position: fixed;
+    width: 100%;
+    z-index: 99;
+}
+.pos p a {
+    display: block;
+    text-decoration: none;
+    padding: 10px 20px;
+    color: rgba(0, 0, 0, 0.562);
+    font-size: 16px;
+}
+
+
+.pos .dropdown {
+    position: relative;
+} 
+
+.pos .dropdown .dropbtn {
+    float: right;
+    padding: 11px 15px; 
+    color:black;
+    margin-top: -45px;
+   
+}
+
+
+.pos .dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: white;
+    width: 100vw;
+
+}
+
+.pos .dropdown-menu a {
+ display: block;
+ text-decoration: none;
+ padding: 15px 20px;
+ color: rgba(0, 0, 0, 0.877);
+ font-weight: 500;
+ font-size: 18px;
+}
+.pos .dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.resp .logo{
+    background-color: black;
+    color: white;
+    width: 45%;
+    padding: 10px 0 10px 30px;
+    margin: -46% 0 0 24% ;
+    letter-spacing: 8px;
+    font-size: 25px;
+    font-weight: 100;
+    position: absolute;
+    
+}
+.resp{
+    display: none;
+    position: relative;
+}
+
+.pot{
+    display: none;
+
+}
+
+
+nav {
+    width: 100%;
+    background-color:white;
+    height: 45px;
+    position: fixed;
+    box-shadow:  0 0 8px 0 black;
+    z-index:99;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav ul li{
+    display: inline-block;
+    padding: 10px 15px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+
+nav p{
+    float: right;
+    margin-top:-42px ;
+    padding:17px  15px  15px 15px;
+}
+
+nav p:hover{
+    color: white;
+    background-color: red;
+}
+
+.banner{
+position: relative;
+opacity: .8;
+}
+ 
+.banner p{
+position: absolute;
+background-color: rgba(0, 0, 0, 0.904);
+color: white;
+text-align: center;
+padding:  15px 20px;
+letter-spacing: 8px;
+font-size: 24px;
+left: 40%;
+bottom: 200px;
+}
+ 
+.banner img {
+   margin-top: 40px;
+  
+}
+
+.about{
+    padding: 80px 20%;
+  
+}
+
+.about h3{
+    text-align: center;
+    color: rgba(0, 0, 0, 0.575);
+    font-weight:100;
+    font-size: 25px;
+}
+
+.about .mid {
+    padding:  40px 0 30px 0;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.733);
+}
+
+.about p{
+ color: rgba(0, 0, 0, 0.671);
+ line-height: 1.7;
+ font-size: 15px;
+}
+
+
+.name .left .up{
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.493);
+    text-align: center;
+    padding-bottom: 40px;
+
+}
+
+.name{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5%;
+    padding: 0 20%;
+}
+
+.name .left img {
+    width: 400px;
+    opacity: 0.5;
+}
+
+.name .left img:hover{
+    opacity: 1;
+}
+
+.name .right p{
+    width: 74%;
+    margin: -20px 0  50px 0;
+    line-height: 1.7;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.671);
+}
+
+.container{
+    padding:50px 20% ;
+}
+
+
+ .skills p{
+    text-align: center; 
+}
+
+
+.container .bar-title{
+    color: rgba(0, 0, 0, 0.671);
+    letter-spacing: 8px;
+}
+
+
+.container .bar{
+    background-color: gainsboro;
+    width: 100%;
+    height: 35px;
+    margin :20px 0 ;
+}
+
+
+.container .bar-inner1{
+ background-color: rgba(3, 3, 3, 0.445);
+ height: 100%;
+ width: 90%;
+ position: relative;
+ display: flex;
+ flex-direction: row;
+ justify-content: center;
+ align-items: center;
+ color: white;
+}
+
+.container .bar-inner2{
+background-color: rgba(3, 3, 3, 0.445);
+ height: 100%;
+ width: 85%;
+ position: relative;
+ display: flex;
+ flex-direction: row;
+ justify-content: center;
+ align-items: center;
+ color: white;
+}
+
+.container .bar-inner3{
+ background-color: rgba(3, 3, 3, 0.445);
+ height: 100%;
+ width: 75%;
+ position: relative;
+ display: flex;
+ flex-direction: row;
+ justify-content: center;
+ align-items: center;
+ color: white;
+}
+
+.container .bar-inner::after{
+position: absolute;
+right: 2.5%;
+content: attr(data-percent);
+}
+
+.port{
+   background-color: rgba(3, 3, 3, 0.575); 
+  color: white; 
+  height: 80px; 
+  padding: 30px 0 15px;
+}
+
+.port .cont1{
+align-items: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20%;
+  padding-top:0px ;
+  font-weight: 500;
+  font-size: 25px;
+}
+
+.port .cont2{
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 17.5%;
+  padding-top: 15px;
+}
+
+ .add {
+    opacity: .8;
+    position: relative;
+}
+
+.add p{
+   left: 40%;
+   bottom: 200px;
+    text-align: center;
+    font-size: 35px;
+    font-weight: 500;
+    letter-spacing: 8px;
+    color: white;
+    position: absolute;
+}
+
+.but{
+text-align: center;
+padding: 40px 0 60px 0;
+}
+
+button{
+    padding: 15px;
+    border: none;
+    background-color: gainsboro;
+}
+
+.cont {
+    opacity: .8;
+    position: relative;
+}
+
+.cont .txt{
+    position: absolute;
+    left: 40%;
+    bottom: 250px;
+}
+
+.cont .txt p{
+    color: white;
+    letter-spacing: 10px;
+    font-size: 35px;
+}
+
+.work h3 {
+    text-align: center;
+     margin:70px 0 10px 0 ;
+      color: rgba(0, 0, 0, 0.493);
+}
+
+.work p {
+    text-align: center;
+     margin:10px 0 10px 0 ;
+      color: rgba(0, 0, 0, 0.493);
+}
+
+.work .gallary{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20%;
+    gap: 20px 30px;
+}
+   
+.work .gallary img{
+    width: 200px;
+}
+.work .gallary img:hover{
+opacity: 0.5;
+}
+.cam button{
+    text-align: center;
+    padding: 10px;
+}
+
+
+.contact{
+    color: rgba(0, 0, 0, 0.493);
+    padding: 0 20%;
+    
+}
+
+.contact h2{
+    padding: 60px 0 20px 0;
+    text-align: center;
+}
+.contact  .mid{
+    padding: 18px 0  0 0;
+    text-align: center;
+}
+
+
+.contact .content .left{
+    padding:0 0 170px 20px;
+}
+.contact .content .left img {
+    border-radius: 5px;
+  
+}
+
+.contact .content{
+ display: flex;
+ flex-direction: row;
+ justify-content: center;
+ align-items: center;
+ gap: 4%;
+}
+
+.contact .content .right form input{
+   width: 45%; 
+   height: 35px;
+   text-indent: 5px;
+}
+
+.contact .content .right form {
+    width: 100%;
+ }
+
+.contact .content .right form .msg{
+    margin: 5px 0;
+    width: 91.5%;
+}
+
+.contact .content .right form button{
+  margin-left: 43%;  
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 15px  ;
+}
+
+.contact .content .right form button:hover{
+    background-color: gainsboro;
+    color: black;
+}
+.contact .content .right{
+    width: 100%;
+    padding-top: 70px;
+}
+
+.contact .content .right .sit {
+    padding-bottom: 15px;
+    }
+
+
+.contact .content .right p  {
+padding-bottom: 15px;
+font-size: 18px;
+font-weight: 400;
+    }
+    
+.contact .content .right p span{
+ padding-left: 15px;
+}
+
+
+
+.work h3 {
+    text-align: center;
+    margin:70px 0 0 0 ;
+    color: rgba(0, 0, 0, 0.493);
+}
+
+.work p {
+    text-align: center;
+     margin:10px 0 10px 0 ;
+      color: rgba(0, 0, 0, 0.493);
+}
+
+.work .gallary{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20%;
+    gap: 20px 30px;
+}
+   
+.work .gallary img{
+    width: 200px;
+}
+
+
+footer{
+    width: 100%;
+    height: 300px;
+    background-color:rgba(0, 0, 0, 0.452) ;
+    color: white;
+    margin-top: 150px;
+    text-align: center;
+}
+footer:hover{
+    background-color: black;
+}
+footer .icons{
+    padding: 3% 0 30px 0;
+    font-size: 23px;
+}
+footer .icons p {
+    display: inline-block;
+}
+
+
+footer .icons p:hover {
+    display: inline-block;
+    color: rgba(255, 255, 255, 0.418);
+}
+
+footer p a{
+color: white;
+}
+
+footer p a:hover{
+color: green;
+}
+
+footer button:hover{
+    background-color: rgba(220, 220, 220, 0.582);
+    }
+footer button{
+margin-top: 90px;
+}
+
+footer button a{
+    color: black;
+    text-decoration: none;
+    padding: 5px 7px;
+}
+@media screen and (max-width:1440px){
+    .contact .content .right form {
+        width: 100%;
+        padding: 20px 15px;
+     }
+     .contact .content .right form button{
+        
+        margin: 15px 0 0 66%;
+      }
+      
+
+}
+ @media screen and (max-width:768px) {
+  
+    .banner .mid p{
+        left: 27%;
+        bottom: 100px;
+        }
+  
+        .about{
+            padding: 80px 2%
+        }
+       
+        .name{
+            padding: 0 3%;
+        }
+        .name .right p{
+            width: 100%;
+        }
+
+        .container{
+            padding:50px 2% ;
+        }
+
+
+
+        .add p{
+           left: 35%;
+        }
+
+       .work .gallary{
+          
+           padding: 0 2%;
+           gap: 15px ;
+       }
+       
+       .work .gallary img{
+           width: 170px;
+       }
+
+.cont .txt {
+left: 36%;
+}
+  
+.contact{
+    color: rgba(0, 0, 0, 0.493);
+    padding: 0 2%; 
+}
+
+.contact .content .left img {
+    border-radius: 5px;
+    width: 220px;
+  
+}
+
+
+   .contact .content .right form {
+    width: 100%;
+    padding: 15px 10px;
+ }
+
+ .contact .content .right form button{
+    margin-left: 65%;  
+    margin-top: 15px;
+  }
+
+}
+
+@media screen and (max-width:1024px) {
+
+    .banner .mid p{
+        left: 32%;
+        bottom: 160px;
+        }
+   .about{
+            padding: 80px 3%
+        }
+   .name{
+            padding: 0 1%;
+            margin: 0  0 0 3%;
+        }
+    .container{
+            padding:50px 2% ;
+        }
+   .add p{
+            left: 35%;
+         }
+
+    .work .gallary{
+          
+            padding: 0 1%;
+            gap: 15px ;
+}
+.contact{
+    color: rgba(0, 0, 0, 0.493);
+    padding: 0 2%; 
+}
+.contact .content .right form {
+    padding: 25px 0 0 0;
+ }
+
+ .contact .content .right form button{
+    margin-left: 70%;  
+    margin-top: 15x;
+  }
+}
+
+@media screen and (max-width:425px) {
+    nav{
+        display: none;
+    }
+  .pos{
+    display: block;
+  }
+
+  .banner p{
+    display: none;
+    
+    }
+
+    .about{
+        padding: 80px 3%;
+    }
+    .about p{
+        font-size: 18px;
+        
+    }
+
+    .banner{
+        display: none
+    }
+    .resp{
+        display: block;
+    }
+
+    .name{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5%;
+        padding: 0 2%;
+    }
+    .name .right{
+     display: none;
+    }
+    .name .left  img{
+     width: 350px;
+    }
+
+    .name .left .up{
+        font-weight: 600;
+        color: rgba(0, 0, 0, 0.493);
+        text-align: center;
+        padding-bottom: 40px;
+    
+    }
+    
+    
+    .skills .red{
+       color: rgba(0, 0, 0, 0.61);
+       padding-top: 20px;
+    }
+
+    .container{
+        padding:50px 2% ;
+    }
+    
+      .port   {
+        display: none;
+      }
+
+      
+      .pot{
+        text-align: center;
+        color: white;
+        background-color: rgba(0, 0, 0, 0.548);
+        display: block;
+        padding: 30px 0;
+      }
+      .pot p{
+        padding-bottom: 30px;
+      }
+      .pot .pots{
+        font-weight: 500;
+        font-size: 25px;
+        padding-bottom: 10px;
+      }
+      .work .gallary{
+        padding: 0 7%;
+        flex-direction: column;
+        gap: 0;
+    }
+      
+    .work .gallary img{
+        width: 370px;
+    }
+
+    .contact{
+        color: rgba(0, 0, 0, 0.493);
+        padding: 0 2%;
+        
+    }
+    .contact .content .right form button{
+  margin-left: 40%;  
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 15px  ;
+}
+.contact .content{
+    flex-direction: column;
+   }
+ZSWER
+
+   .contact .content .left{
+    padding:10px 0 5px 0;
+}
+
+.contact .content .left img {
+    border-radius: 5px;
+    width: 370px;
+  
+}
+.contact .content .right{
+    width: 100%;
+    padding-top: 5px;
+}
+
+
+ 
+ .contact .content .right form{
+     width: 90%;
+     margin-left: 10px;
+  }
+ .contact .content .right form .msg{
+     width: 100%;
+     margin-bottom: -4px;
+   
+ }
+ .contact .content .right form .nam{
+    width: 100%;
+ }
+ .contact .content .right form .gm{
+    width: 100%;
+ }
+
+ .contact .content .right form button{
+    margin-left: 62%;  
+    padding: 15px  ;
+  }
+  .contact .content .right p{
+   margin-left: 30px;
+ }
+
+ .add p{
+    left: 20%;
+    bottom: 190px;
+ }
+ .cont .txt{
+    left: 25%;
+    bottom: 240px;
+}
+
+}
